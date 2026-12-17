@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-bg-main: #0B0D12;
+  --color-bg-sidebar: #11141C;
+  --color-bg-card: #171B25;
+  --color-border-subtle: #252B38;
+  --color-accent: #6366F1;
+  --color-accent-hover: #4F46E5;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0B0D12;
+    color: #F8FAFC;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0B0D12;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #252B38;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #363F52;
+  }
+}
+
+/* Date input calendar icon dark theme tweak */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator,
+input[type="month"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.8);
+  cursor: pointer;
+}
